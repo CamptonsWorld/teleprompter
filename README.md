@@ -2,7 +2,7 @@
 
 Read a script from your phone or computer, record it, and save the MP3.
 
-**Open it: https://orionopenwow.github.io/teleprompter/**
+**Open it: https://camptonsworld.github.io/teleprompter/**
 
 1. Pick a script and press **Record**. Allow the microphone the first time.
 2. Read the bright line. Tap any line to jump to it, or change the speed.
