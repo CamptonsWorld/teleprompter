@@ -1,6 +1,69 @@
 {
  "scripts": [
   {
+   "id": "6-activate-people",
+   "group": "Record today",
+   "title": "Do a good deed right now",
+   "note": "Good one to record first. After “I'll wait,” stay quiet for a second.",
+   "lines": [
+    "You can do a good deed before this video ends.",
+    "Think of someone you know who lives alone.",
+    "Now text them. Just say, “Hey, how are you doing?”",
+    "Go on, pause me. I'll wait.",
+    "Did you send it? Okay, that's one good deed.",
+    "And there are thirty like it on World of Ideas.",
+    "One small good thing a day, for a month.",
+    "Give away one thing you don't use anymore.",
+    "Write a thank-you note to a teacher or a nurse.",
+    "Learn one phrase in a language your neighbor speaks.",
+    "Pick your next one at World of Ideas dot Earth.",
+    "If you sent that text, comment “sent,” and dare a friend."
+   ]
+  },
+  {
+   "id": "5-core-team",
+   "group": "Record today",
+   "title": "Join my core team",
+   "note": "Say it like you're asking one friend for help.",
+   "lines": [
+    "I'm looking for someone who breaks websites for fun.",
+    "Tap everything, then tell me what broke.",
+    "If that's you, I've got an open seat.",
+    "I also want the friend who talks to the new person at the party.",
+    "And the one who can make a tough call and explain why.",
+    "I'm building the team behind World of Ideas, the social network for ideas.",
+    "It's volunteer, so no pay for now.",
+    "You've got to be eighteen, and a member first.",
+    "A week for testers. Two for the welcome crew. A month for moderators.",
+    "So join free today, and your clock starts now.",
+    "Then find your team at World of Ideas dot Earth, slash helpers.",
+    "I read every offer.",
+    "Who just popped into your head? Tag them."
+   ]
+  },
+  {
+   "id": "7-missions",
+   "group": "Record today",
+   "title": "One Monday, five friends",
+   "note": "The first big mission day. This one goes out before January 18.",
+   "lines": [
+    "Give me one Monday morning and five of your friends.",
+    "It's January eighteenth, Martin Luther King Junior Day.",
+    "It's the one federal holiday set aside for helping out.",
+    "So go do one good thing with your neighbors.",
+    "A food bank shift. A warm-clothes drive. A park cleanup.",
+    "Small crew, close to home, done by lunchtime.",
+    "Now picture the next town over doing it too.",
+    "And the town after that. Same day.",
+    "The whole plan's right here.",
+    "It tells you to call the food bank before you show up.",
+    "It even says who carries the first aid kit.",
+    "And it's only the first of nine big days in twenty twenty-seven.",
+    "Find it at World of Ideas dot Earth.",
+    "Okay, who are your five?"
+   ]
+  },
+  {
    "id": "1-job-board",
    "group": "First four videos",
    "title": "Job board for Earth",
